@@ -29,7 +29,8 @@ public class ErrorValidationsTest extends BaseTest {
 		productCatalogue.addProductToCart(productName);
 		CartPage cartPage=productCatalogue.goToCartPage();
 		Boolean match=cartPage.verifyProductDisplay("ZARA COAT 33");
-		Assert.assertFalse(match);
+		Assert.assertFalse(match);//testGIT
+		
 	
 	}
 
